@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "llm",
+      "name": "Qwen 2.5 1.5B Instruct (Q4_K_M)",
+      "type": "llm",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "size_bytes": 1117320736,
+      "sha256": "FILL_AFTER_DOWNLOAD",
+      "required": true
+    },
+    {
+      "id": "stt",
+      "name": "Whisper base (ggml)",
+      "type": "stt",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin",
+      "filename": "ggml-base.bin",
+      "size_bytes": 147951465,
+      "sha256": "FILL_AFTER_DOWNLOAD",
+      "required": true
+    },
+    {
+      "id": "tts",
+      "name": "Piper en_US voice (lessac, medium)",
+      "type": "tts",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/medium/en_US-lessac-medium.onnx",
+      "filename": "en_US-lessac-medium.onnx",
+      "size_bytes": 63201942,
+      "sha256": "FILL_AFTER_DOWNLOAD",
+      "required": true
+    },
+    {
+      "id": "tts_config",
+      "name": "Piper voice config",
+      "type": "tts_config",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/medium/en_US-lessac-medium.onnx.json",
+      "filename": "en_US-lessac-medium.onnx.json",
+      "size_bytes": 5000,
+      "sha256": "FILL_AFTER_DOWNLOAD",
+      "required": true
+    }
+  ]
+}
