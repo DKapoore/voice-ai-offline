@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "models": [
     {
       "id": "llm",
@@ -7,8 +7,8 @@
       "type": "llm",
       "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf",
       "filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
-      "size_bytes": 1117320736,
-      "sha256": "FILL_AFTER_DOWNLOAD",
+      "size_bytes": 0,
+      "sha256": "",
       "required": true
     },
     {
@@ -17,8 +17,8 @@
       "type": "stt",
       "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin",
       "filename": "ggml-base.bin",
-      "size_bytes": 147951465,
-      "sha256": "FILL_AFTER_DOWNLOAD",
+      "size_bytes": 0,
+      "sha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe",
       "required": true
     },
     {
@@ -27,8 +27,8 @@
       "type": "tts",
       "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/medium/en_US-lessac-medium.onnx",
       "filename": "en_US-lessac-medium.onnx",
-      "size_bytes": 63201942,
-      "sha256": "FILL_AFTER_DOWNLOAD",
+      "size_bytes": 0,
+      "sha256": "5efe09e69902187827af646e1a6e9d269dee769f9877d17b16b1b46eeaaf019f",
       "required": true
     },
     {
@@ -37,8 +37,8 @@
       "type": "tts_config",
       "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/medium/en_US-lessac-medium.onnx.json",
       "filename": "en_US-lessac-medium.onnx.json",
-      "size_bytes": 5000,
-      "sha256": "FILL_AFTER_DOWNLOAD",
+      "size_bytes": 0,
+      "sha256": "efe19c417bed055f2d69908248c6ba650fa135bc868b0e6abb3da181dab690a0",
       "required": true
     }
   ]
